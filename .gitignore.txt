@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Logs
+*.log
+
+# Secrets (don’t commit your local connection strings)
+appsettings.Development.json
+
+# Other common ignores
+*.dbmdl
+*.jfm
